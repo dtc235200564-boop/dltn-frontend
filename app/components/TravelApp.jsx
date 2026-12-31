@@ -78,7 +78,7 @@ export default function App({ initialLanguage = "vi", page = "home", routeMode =
   const t=translations[language];
   const selected=trips[selectedTrip];
   const detail=detailKey?destinationDetails[detailKey]:null;
-  useEffect(()=>{document.documentElement.lang=language;localStorage.setItem("websiteLanguage",language);},[language]);
+  useEffect(()=>{document.documentElement.lang=language;},[language]);
   useEffect(()=>{
     const page=document.querySelector(".travel-page-enter");
     const timer=setTimeout(()=>page?.classList.add("language-ready"),750);

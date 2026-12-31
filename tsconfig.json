@@ -25,7 +25,8 @@
         "./*"
       ]
     },
-    "jsx": "react-jsx"
+    "jsx": "react-jsx",
+    "esModuleInterop": true
   },
   "include": [
     "next-env.d.ts",
