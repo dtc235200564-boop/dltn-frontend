@@ -1,0 +1,102 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f3f7f2;
+  color: #243b2b;
+}
+
+.page {
+  min-height: 100vh;
+  font-family: var(--font-vietnamese), sans-serif;
+}
+
+.page.vi,
+.page.lo {
+  background: #f3f7f2;
+}
+
+.page.lo {
+  font-family: var(--font-lao), sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 8%;
+  background: white;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.navbar h2 {
+  font-size: 20px;
+}
+
+.language {
+  display: flex;
+  gap: 20px;
+}
+
+.language a {
+  color: #25834b;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.content {
+  max-width: 850px;
+  margin: 100px auto;
+  padding: 25px;
+  text-align: center;
+}
+
+.tag {
+  color: #25834b;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.content h1 {
+  font-size: clamp(28px, 5vw, 46px);
+  line-height: 1.5;
+  margin-bottom: 25px;
+}
+
+.description {
+  font-size: 18px;
+  line-height: 2;
+  margin-bottom: 35px;
+}
+
+.button {
+  display: inline-block;
+  padding: 14px 25px;
+  background: #25834b;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+.button:hover {
+  background: #176334;
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+  }
+
+  .content {
+    margin: 45px auto;
+    padding: 20px;
+  }
+
+  .description {
+    font-size: 16px;
+  }
+}
